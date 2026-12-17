@@ -1,1 +1,1 @@
-"""LLM client abstractions, prompts, and safety guards."""
+"""Image validation and normalization utilities."""

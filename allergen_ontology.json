@@ -1,0 +1,198 @@
+{
+  "milk": {
+    "display_name": "Milk / Dairy",
+    "user_aliases": ["milk", "dairy", "lactose", "milk protein", "casein", "whey"],
+    "keywords": [
+      "milk", "butter", "ghee", "cheese", "paneer", "curd", "dahi",
+      "yogurt", "yoghurt", "cream", "malai", "whey", "casein", "caseinate",
+      "lactose", "buttermilk", "chaas", "lassi", "khoa", "khoya", "mawa",
+      "chhena", "rabri", "condensed milk", "milk powder", "skimmed milk",
+      "milk solids", "custard", "ice cream", "ricotta", "mozzarella", "parmesan"
+    ],
+    "ambiguous_keywords": ["creamy", "butter-flavored"],
+    "exclude_phrases": [
+      "peanut butter", "almond butter", "cashew butter", "hazelnut butter",
+      "sesame butter", "sunflower butter", "cocoa butter", "coconut milk",
+      "almond milk", "soy milk", "soya milk", "oat milk", "rice milk",
+      "cashew milk", "hemp milk", "coconut cream", "cream of tartar"
+    ],
+    "off_tags": ["en:milk"],
+    "note": "Lactose intolerance is different from milk allergy."
+  },
+  "egg": {
+    "display_name": "Egg",
+    "user_aliases": ["egg", "eggs"],
+    "keywords": [
+      "egg", "eggs", "egg white", "egg yolk", "albumen", "albumin",
+      "mayonnaise", "mayo", "meringue", "aioli", "lysozyme", "ovalbumin",
+      "ovomucoid", "anda", "frittata", "omelette", "omelet", "quiche"
+    ],
+    "ambiguous_keywords": ["noodle", "pasta", "brioche", "hollandaise"],
+    "exclude_phrases": ["eggplant", "egg fruit"],
+    "off_tags": ["en:eggs"]
+  },
+  "peanut": {
+    "display_name": "Peanut",
+    "user_aliases": ["peanut", "peanuts", "groundnut", "groundnuts"],
+    "keywords": [
+      "peanut", "peanuts", "groundnut", "groundnuts", "arachis",
+      "peanut oil", "peanut butter", "peanut flour", "moongphali",
+      "mungfali", "singdana", "kadalai", "verkadalai", "satay"
+    ],
+    "ambiguous_keywords": ["satay sauce"],
+    "exclude_phrases": [],
+    "off_tags": ["en:peanuts"]
+  },
+  "tree_nuts": {
+    "display_name": "Tree Nuts",
+    "user_aliases": ["tree_nuts", "tree nuts", "tree nut", "nuts", "nut"],
+    "keywords": [
+      "almond", "almonds", "badam", "cashew", "cashews", "kaju",
+      "walnut", "walnuts", "akhrot", "pistachio", "pistachios", "pista",
+      "hazelnut", "hazelnuts", "filbert", "pecan", "pecans",
+      "brazil nut", "brazil nuts", "macadamia", "pine nut", "pine nuts",
+      "pignoli", "chilgoza", "chestnut", "chestnuts", "marzipan", "praline",
+      "nougat", "gianduja", "nutella"
+    ],
+    "ambiguous_keywords": ["mixed nuts", "nut paste", "nut butter"],
+    "exclude_phrases": ["nutmeg", "butternut", "coconut", "water chestnut", "groundnut", "peanut"],
+    "off_tags": ["en:nuts"]
+  },
+  "soy": {
+    "display_name": "Soy / Soybeans",
+    "user_aliases": ["soy", "soya", "soybean", "soybeans"],
+    "keywords": [
+      "soy", "soya", "soybean", "soybeans", "soya bean", "tofu",
+      "edamame", "miso", "tempeh", "soy sauce", "tamari", "shoyu",
+      "soy lecithin", "soya lecithin", "soy milk", "soya milk",
+      "soy protein", "tvp", "textured vegetable protein", "natto"
+    ],
+    "ambiguous_keywords": ["lecithin", "vegetable protein"],
+    "exclude_phrases": [],
+    "off_tags": ["en:soybeans"]
+  },
+  "wheat": {
+    "display_name": "Wheat",
+    "user_aliases": ["wheat", "wheat flour"],
+    "keywords": [
+      "wheat", "whole wheat", "wheat flour", "atta", "maida",
+      "semolina", "rava", "sooji", "suji", "durum", "couscous",
+      "bulgur", "farina", "seitan", "spelt", "kamut", "einkorn",
+      "emmer", "triticale", "wheatgrass", "wheat germ", "wheat bran",
+      "chapati", "roti", "naan", "paratha", "puri", "bhatura", "samosa pastry"
+    ],
+    "ambiguous_keywords": ["flour", "bread", "noodles", "pasta", "biscuit", "cracker", "cake", "pastry", "batter", "breadcrumbs"],
+    "exclude_phrases": ["buckwheat", "rice flour", "corn flour", "cornflour", "chickpea flour", "gram flour", "almond flour", "coconut flour", "oat flour", "gluten-free bread", "gluten-free pasta"],
+    "off_tags": ["en:wheat", "en:gluten"]
+  },
+  "gluten_cereals": {
+    "display_name": "Gluten-Containing Cereals",
+    "user_aliases": ["gluten_cereals", "gluten", "gluten cereals", "celiac", "coeliac"],
+    "keywords": [
+      "gluten", "wheat", "barley", "rye", "triticale", "spelt",
+      "kamut", "malt", "malted", "brewer's yeast", "seitan",
+      "semolina", "durum", "bulgur", "couscous", "farro",
+      "atta", "maida", "rava", "sooji", "jau", "dalia"
+    ],
+    "ambiguous_keywords": ["oats", "oat", "oatmeal", "flour", "soy sauce", "beer", "lager", "ale"],
+    "exclude_phrases": ["buckwheat", "gluten-free", "certified gluten-free"],
+    "off_tags": ["en:gluten"]
+  },
+  "fish": {
+    "display_name": "Fish",
+    "user_aliases": ["fish", "finfish"],
+    "keywords": [
+      "fish", "anchovy", "anchovies", "salmon", "tuna", "cod",
+      "haddock", "halibut", "mackerel", "sardine", "sardines",
+      "trout", "tilapia", "snapper", "bass", "catfish", "rohu",
+      "katla", "hilsa", "pomfret", "surimi", "fish sauce",
+      "worcestershire sauce", "bonito", "dashi", "caviar", "roe"
+    ],
+    "ambiguous_keywords": ["caesar dressing", "asian sauce"],
+    "exclude_phrases": ["starfish", "jellyfish", "crayfish", "shellfish"],
+    "off_tags": ["en:fish"]
+  },
+  "crustaceans": {
+    "display_name": "Crustaceans (Shellfish)",
+    "user_aliases": ["crustaceans", "crustacean", "shellfish", "shrimp", "prawn", "crab", "lobster"],
+    "keywords": [
+      "crustacean", "crustaceans", "shrimp", "prawn", "prawns",
+      "crab", "lobster", "crawfish", "crayfish", "langoustine",
+      "scampi", "krill", "jhinga", "chingri", "shrimp paste", "belacan"
+    ],
+    "ambiguous_keywords": ["shellfish", "seafood"],
+    "exclude_phrases": ["crabapple"],
+    "off_tags": ["en:crustaceans"]
+  },
+  "molluscs": {
+    "display_name": "Molluscs",
+    "user_aliases": ["molluscs", "mollusks", "mollusc", "mollusk"],
+    "keywords": [
+      "mollusc", "molluscs", "mollusk", "mollusks", "clam", "clams",
+      "mussel", "mussels", "oyster", "oysters", "scallop", "scallops",
+      "squid", "calamari", "octopus", "snail", "escargot", "abalone",
+      "cockle", "cockles", "whelk", "oyster sauce"
+    ],
+    "ambiguous_keywords": ["shellfish", "seafood"],
+    "exclude_phrases": [],
+    "off_tags": ["en:molluscs"]
+  },
+  "sesame": {
+    "display_name": "Sesame",
+    "user_aliases": ["sesame", "sesame seeds"],
+    "keywords": [
+      "sesame", "sesame seed", "sesame seeds", "sesame oil",
+      "gingelly", "gingelly oil", "til", "ellu", "tahini",
+      "halva", "halvah", "gomashio", "benne", "simsim"
+    ],
+    "ambiguous_keywords": ["hummus", "baba ganoush", "burger bun"],
+    "exclude_phrases": [],
+    "off_tags": ["en:sesame-seeds"]
+  },
+  "mustard": {
+    "display_name": "Mustard",
+    "user_aliases": ["mustard", "mustard seed"],
+    "keywords": [
+      "mustard", "mustard seed", "mustard seeds", "mustard oil",
+      "dijon", "rai", "sarson", "kasundi", "kadugu", "aavalu"
+    ],
+    "ambiguous_keywords": ["curry powder", "pickle masala", "salad dressing"],
+    "exclude_phrases": ["mustard greens"],
+    "off_tags": ["en:mustard"]
+  },
+  "celery": {
+    "display_name": "Celery",
+    "user_aliases": ["celery", "celeriac"],
+    "keywords": [
+      "celery", "celeriac", "celery salt", "celery seed",
+      "celery leaf", "celery stalk", "celery powder"
+    ],
+    "ambiguous_keywords": ["mirepoix", "vegetable stock", "bouillon"],
+    "exclude_phrases": [],
+    "off_tags": ["en:celery"]
+  },
+  "lupin": {
+    "display_name": "Lupin",
+    "user_aliases": ["lupin", "lupine", "lupini"],
+    "keywords": [
+      "lupin", "lupine", "lupini", "lupin flour", "lupin bean",
+      "lupin beans", "lupini beans"
+    ],
+    "ambiguous_keywords": [],
+    "exclude_phrases": [],
+    "off_tags": ["en:lupin"]
+  },
+  "sulphites": {
+    "display_name": "Sulphites / Sulfites",
+    "user_aliases": ["sulphites", "sulfites", "sulphite", "sulfite", "sulfur dioxide"],
+    "keywords": [
+      "sulphite", "sulphites", "sulfite", "sulfites",
+      "sulfur dioxide", "sulphur dioxide", "metabisulfite", "metabisulphite",
+      "sodium sulfite", "sodium sulphite", "potassium bisulfite",
+      "e220", "e221", "e222", "e223", "e224", "e226", "e227", "e228"
+    ],
+    "ambiguous_keywords": ["dried fruit", "raisins", "dried apricots", "wine", "vinegar", "molasses"],
+    "exclude_phrases": [],
+    "off_tags": ["en:sulphur-dioxide-and-sulphites"]
+  }
+}
